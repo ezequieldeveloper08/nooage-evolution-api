@@ -9,7 +9,7 @@ services:
       - redis
       - evolution-postgres
     ports:
-      - "127.0.0.1:8080:8080"
+      - "127.0.0.1:5050:5050"
     volumes:
       - evolution_instances:/evolution/instances
     networks:
@@ -18,7 +18,7 @@ services:
     env_file:
       - .env
     expose:
-      - "8080"
+      - "5050"
 
   frontend:
     container_name: evolution_frontend
